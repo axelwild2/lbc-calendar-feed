@@ -39,28 +39,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/the-mythic-return-journe
  y-17-nov-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Buddhism & Meditation Weekend
-DTSTART;TZID=Europe/London:20261127T190000
-DTEND;TZID=Europe/London:20261127T150000
-UID:954949369e6fb0c65ae9b971@lbc-ics
-DESCRIPTION:Curious about retreats? This introductory weekend is an ideal 
- first taste. Break out of your routine and spend two days learning transfo
- rmative practices\, connecting with others\, and enjoying the beautiful Su
- ffolk countryside.
-URL:https://www.londonbuddhistcentre.com/whats-on/buddhism-meditation-week
- end-nov-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Buddhist Sunday School
-DTSTART;TZID=Europe/London:20261129T103000
-DTEND;TZID=Europe/London:20261129T123000
-UID:97a358f768ab043c76da9cbf@lbc-ics
-DESCRIPTION:Encouraging and developing children's mindfulness and kindness
-  through Buddhist teaching\, practice\, storytelling and crafts.
-URL:https://www.londonbuddhistcentre.com/whats-on/buddhist-sunday-school-2
- 9-nov-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Online Morning Meditation
 DTSTART;TZID=Europe/London:20261130T073000
 DTEND;TZID=Europe/London:20261130T083000
@@ -317,5 +295,24 @@ DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
   meditation - encouraging flexibility\, strength and awareness of physical
   sensations.
 URL:https://www.londonbuddhistcentre.com/whats-on/morning-yoga-5-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sub30 Breakfast Seminar
+DTSTART;TZID=Europe/London:20261205T103000
+DTEND;TZID=Europe/London:20261205T123000
+UID:ef8dc5d78332061297b0813b@lbc-ics
+DESCRIPTION:Join this vibrant monthly seminar for people aged 18–30\, an
+ d explore Buddhist wisdom in the context of the modern world.
+URL:https://www.londonbuddhistcentre.com/whats-on/sub30-breakfast-seminar-
+ 05-dec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Saturday Morning Class
+DTSTART;TZID=Europe/London:20261205T103000
+DTEND;TZID=Europe/London:20261205T123000
+UID:a74f446b956e094782a876e2@lbc-ics
+DESCRIPTION:Drop in and visit us in Bethnal Green to either learn to medit
+ ate from scratch or join the regulars to take your practice deeper.
+URL:https://www.londonbuddhistcentre.com/whats-on/sat-morn-5-dec
 END:VEVENT
 END:VCALENDAR
