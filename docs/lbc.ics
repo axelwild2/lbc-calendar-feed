@@ -50,99 +50,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
  n-30-nov-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261130T120000
-DTEND;TZID=Europe/London:20261130T124500
-UID:5891d552e8f77bf933674b68@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-mon-30-nov
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261130T130000
-DTEND;TZID=Europe/London:20261130T140000
-UID:4ca4405a1ee2d7edbf7d17c5@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-mon-30-nov
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Evening Yoga Class
-DTSTART;TZID=Europe/London:20261130T173000
-DTEND;TZID=Europe/London:20261130T183000
-UID:c86689d44b5aae365649a469@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-30-nov
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dharma Night Series: The Great Phases of Buddhism
-DTSTART;TZID=Europe/London:20261130T191500
-DTEND;TZID=Europe/London:20261130T213000
-UID:8055eb15aae6b6926f048321@lbc-ics
-DESCRIPTION:In this Dharma Night series we'll look at how each of the thre
- e great yanas—or vehicles—offers a distinct vision of the mind\, pract
- ice\, and the nature of the Buddha. Join us for an evening of meditation\,
-  discussion and Dharma teaching.
-URL:https://www.londonbuddhistcentre.com/whats-on/dharma-night-30-nov
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261201T120000
-DTEND;TZID=Europe/London:20261201T124500
-UID:b302d3c98bb30ec8df9ad338@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-tue-1-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261201T130000
-DTEND;TZID=Europe/London:20261201T140000
-UID:9233b77a4e9adff2542a16d4@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-tue-1-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Volunteering Session
-DTSTART;TZID=Europe/London:20261201T141500
-DTEND;TZID=Europe/London:20261201T150000
-UID:9de560b688927738bbb69d2d@lbc-ics
-DESCRIPTION:Come along after the lunchtime class to work alongside the car
- etakers in looking after the fabric of the Centre. A wonderful way to give
-  back to the LBC.
-URL:https://www.londonbuddhistcentre.com/whats-on/volunteer-session-1-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Qigong
-DTSTART;TZID=Europe/London:20261201T173000
-DTEND;TZID=Europe/London:20261201T183000
-UID:3a3e0a1b4e77b16bc041a3e9@lbc-ics
-DESCRIPTION:Qigong (pronounced "chee-gong") is a system of exercises which
-  helps us cultivate awareness and connect with our bodies through simple b
- reathing exercises and movement techniques\, and can be a great way to pre
- pare for meditation. Join us for a beginner-friendly session led by Serene
- . No experience necessary.
-URL:https://www.londonbuddhistcentre.com/whats-on/qigong-1-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tuesday Night Meditation Class
-DTSTART;TZID=Europe/London:20261201T191500
-DTEND;TZID=Europe/London:20261201T213000
-UID:07c4d7c051f91d9cad920c88@lbc-ics
-DESCRIPTION:You can either learn to meditate from scratch and develop the 
- foundations for a daily practice or join the regulars to build on what you
-  know and discover how to apply Wisdom reflections in meditation.
-URL:https://www.londonbuddhistcentre.com/whats-on/tues-night-1-dec
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Daytime Buddhism & Meditation Class
 DTSTART;TZID=Europe/London:20261202T103500
 DTEND;TZID=Europe/London:20261202T123000
@@ -314,5 +221,102 @@ UID:a74f446b956e094782a876e2@lbc-ics
 DESCRIPTION:Drop in and visit us in Bethnal Green to either learn to medit
  ate from scratch or join the regulars to take your practice deeper.
 URL:https://www.londonbuddhistcentre.com/whats-on/sat-morn-5-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Saturday Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261205T113000
+DTEND;TZID=Europe/London:20261205T124500
+UID:9ddd0b290f5c6e779815c31b@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-sat-5-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261205T130000
+DTEND;TZID=Europe/London:20261205T140000
+UID:adec238122d040f55eeb2f91@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-sat-5-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kum Nye Tibetan Yoga Workshop
+DTSTART;TZID=Europe/London:20261205T150000
+DTEND;TZID=Europe/London:20261205T173000
+UID:91349d0a3ebbaaa873a057c9@lbc-ics
+DESCRIPTION:Kum Nye is a Tibetan movement practice\, similar to tai chi or
+  yoga. This workshop explores simple exercises using movement\, breath and
+  awareness to release tension and develop a deeper sense of ease in both b
+ ody and mind.
+URL:https://www.londonbuddhistcentre.com/whats-on/kum-nye-tibetan-yoga-wor
+ kshop-05-dec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:LGBTQIA+ Sangha Day Retreat
+DTSTART;TZID=Europe/London:20261206T100000
+DTEND;TZID=Europe/London:20261206T160000
+UID:3dc4dc7b66a3948f8fc9f16c@lbc-ics
+DESCRIPTION:A day led by and for people identifying as LGBTQIA+\, with med
+ itation\, talks\, discussion groups and ritual\, focusing on inclusivity a
+ nd deepening friendships.
+URL:https://www.londonbuddhistcentre.com/whats-on/lgbtqia-sangha-day-retre
+ at-06-dec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Buddhism & Deep Ecology Day
+DTSTART;TZID=Europe/London:20261206T100000
+DTEND;TZID=Europe/London:20261206T170000
+UID:67ecf1d03ae28c9efb779e4f@lbc-ics
+DESCRIPTION:Join Sanghasiha\, Guhyasakhi and friends for a day retreat exp
+ loring our relationship with ourselves\, each other and the other-than-hum
+ an world. There will be ritual\, guided meditations\, talks and conversati
+ ons as we deepen our connection with all the beings that we share these la
+ nds with.
+URL:https://www.londonbuddhistcentre.com/whats-on/buddhism-deep-ecology-da
+ y-06-dec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261207T120000
+DTEND;TZID=Europe/London:20261207T124500
+UID:62e0b3c833a930162247e9da@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-mon-7-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261207T130000
+DTEND;TZID=Europe/London:20261207T140000
+UID:3bb0270ea68fb7013e15800d@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-mon-7-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Evening Yoga Class
+DTSTART;TZID=Europe/London:20261207T173000
+DTEND;TZID=Europe/London:20261207T183000
+UID:c9929c2e334c9ccd82f833f8@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-7-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dharma Night Series: The Great Phases of Buddhism
+DTSTART;TZID=Europe/London:20261207T191500
+DTEND;TZID=Europe/London:20261207T213000
+UID:f1df86d0c9865251ff554a1e@lbc-ics
+DESCRIPTION:In this Dharma Night series we'll look at how each of the thre
+ e great yanas—or vehicles—offers a distinct vision of the mind\, pract
+ ice\, and the nature of the Buddha. Join us for an evening of meditation\,
+  discussion and Dharma teaching.
+URL:https://www.londonbuddhistcentre.com/whats-on/dharma-night-7-dec
 END:VEVENT
 END:VCALENDAR
