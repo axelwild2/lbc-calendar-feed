@@ -50,64 +50,15 @@ URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
  n-30-nov-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Daytime Buddhism & Meditation Class
-DTSTART;TZID=Europe/London:20261202T103500
-DTEND;TZID=Europe/London:20261202T123000
-UID:622c4e41596efafb45709cf6@lbc-ics
-DESCRIPTION:In this series\, we will be exploring the essential teachings 
- of Buddhism. We will do this by way of talks\, discussion and workshops lo
- oking at the Three Jewels – Buddha\, Dharma\, Sangha – and seeing how 
- these can guide us in our lives today.
-URL:https://www.londonbuddhistcentre.com/whats-on/daytime-buddhism-2-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261202T120000
-DTEND;TZID=Europe/London:20261202T124500
-UID:be89bbf4e961292f6d147146@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-wed-2-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261202T130000
-DTEND;TZID=Europe/London:20261202T140000
-UID:4a3436c52a9ffe62e2442acf@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-wed-2-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mantra Chanting
-DTSTART;TZID=Europe/London:20261202T173000
-DTEND;TZID=Europe/London:20261202T183000
-UID:935b2859e440dca6787a387e@lbc-ics
-DESCRIPTION:Here's a chance to chant a few different Buddhist mantras in a
-  group as a way to going deeper in one's experience.
-URL:https://www.londonbuddhistcentre.com/whats-on/mantra-chanting-2-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Evening Yoga Class
-DTSTART;TZID=Europe/London:20261202T173000
-DTEND;TZID=Europe/London:20261202T183000
-UID:9a1d9b9ce5d4404e88f183f1@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-2-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wednesday Night Meditation
-DTSTART;TZID=Europe/London:20261202T191500
-DTEND;TZID=Europe/London:20261202T213000
-UID:d829782dc93b3a849f2147d0@lbc-ics
-DESCRIPTION:Our weekly Wednesday class gives you the chance to learn fresh
-  approaches to meditation\, try them out and ask questions to experienced 
- meditators.
-URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-2-dec
+SUMMARY:Online Morning Meditation
+DTSTART;TZID=Europe/London:20261203T073000
+DTEND;TZID=Europe/London:20261203T083000
+UID:2dd90eaa8192c8a52231e59a@lbc-ics
+DESCRIPTION:This week-long series of guided meditation happens at the star
+ t of every month. An opportunity to meditate with others and ask questions
+ .
+URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
+ n-thu-3-dec-26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
@@ -151,6 +102,17 @@ DESCRIPTION:Join us for an evening of meditation\, discussion and Dharma t
  eaching. The second half of the class features a conversation about how we
   can relate themes from the Buddhas teachings to our lives today.
 URL:https://www.londonbuddhistcentre.com/whats-on/thurs-night-3-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online Morning Meditation
+DTSTART;TZID=Europe/London:20261204T073000
+DTEND;TZID=Europe/London:20261204T083000
+UID:891f5829126a2764d19f426c@lbc-ics
+DESCRIPTION:This week-long series of guided meditation happens at the star
+ t of every month. An opportunity to meditate with others and ask questions
+ .
+URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
+ n-fri-4-dec-26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
@@ -318,5 +280,47 @@ DESCRIPTION:In this Dharma Night series we'll look at how each of the thre
  ice\, and the nature of the Buddha. Join us for an evening of meditation\,
   discussion and Dharma teaching.
 URL:https://www.londonbuddhistcentre.com/whats-on/dharma-night-7-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261208T120000
+DTEND;TZID=Europe/London:20261208T124500
+UID:65611070449be616b156f023@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-tue-8-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261208T130000
+DTEND;TZID=Europe/London:20261208T140000
+UID:e8db9907adb91403f8a786d6@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-tue-8-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Volunteering Session
+DTSTART;TZID=Europe/London:20261208T141500
+DTEND;TZID=Europe/London:20261208T150000
+UID:b052ee0bbbce50e9e6801f74@lbc-ics
+DESCRIPTION:Come along after the lunchtime class to work alongside the car
+ etakers in looking after the fabric of the Centre. A wonderful way to give
+  back to the LBC.
+URL:https://www.londonbuddhistcentre.com/whats-on/volunteer-session-8-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Qigong
+DTSTART;TZID=Europe/London:20261208T173000
+DTEND;TZID=Europe/London:20261208T183000
+UID:fb0946cad2bcd02f6c47ba6f@lbc-ics
+DESCRIPTION:Qigong (pronounced "chee-gong") is a system of exercises which
+  helps us cultivate awareness and connect with our bodies through simple b
+ reathing exercises and movement techniques\, and can be a great way to pre
+ pare for meditation. Join us for a beginner-friendly session led by Serene
+ . No experience necessary.
+URL:https://www.londonbuddhistcentre.com/whats-on/qigong-8-dec
 END:VEVENT
 END:VCALENDAR
