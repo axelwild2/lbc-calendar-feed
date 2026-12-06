@@ -39,67 +39,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/the-mythic-return-journe
  y-17-nov-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Morning Yoga Class
-DTSTART;TZID=Europe/London:20261205T100000
-DTEND;TZID=Europe/London:20261205T111500
-UID:39665a32e28c655053d005b2@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/morning-yoga-5-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sub30 Breakfast Seminar
-DTSTART;TZID=Europe/London:20261205T103000
-DTEND;TZID=Europe/London:20261205T123000
-UID:ef8dc5d78332061297b0813b@lbc-ics
-DESCRIPTION:Join this vibrant monthly seminar for people aged 18–30\, an
- d explore Buddhist wisdom in the context of the modern world.
-URL:https://www.londonbuddhistcentre.com/whats-on/sub30-breakfast-seminar-
- 05-dec-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Saturday Morning Class
-DTSTART;TZID=Europe/London:20261205T103000
-DTEND;TZID=Europe/London:20261205T123000
-UID:a74f446b956e094782a876e2@lbc-ics
-DESCRIPTION:Drop in and visit us in Bethnal Green to either learn to medit
- ate from scratch or join the regulars to take your practice deeper.
-URL:https://www.londonbuddhistcentre.com/whats-on/sat-morn-5-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Saturday Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261205T113000
-DTEND;TZID=Europe/London:20261205T124500
-UID:9ddd0b290f5c6e779815c31b@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-sat-5-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261205T130000
-DTEND;TZID=Europe/London:20261205T140000
-UID:adec238122d040f55eeb2f91@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-sat-5-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Kum Nye Tibetan Yoga Workshop
-DTSTART;TZID=Europe/London:20261205T150000
-DTEND;TZID=Europe/London:20261205T173000
-UID:91349d0a3ebbaaa873a057c9@lbc-ics
-DESCRIPTION:Kum Nye is a Tibetan movement practice\, similar to tai chi or
-  yoga. This workshop explores simple exercises using movement\, breath and
-  awareness to release tension and develop a deeper sense of ease in both b
- ody and mind.
-URL:https://www.londonbuddhistcentre.com/whats-on/kum-nye-tibetan-yoga-wor
- kshop-05-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:LGBTQIA+ Sangha Day Retreat
 DTSTART;TZID=Europe/London:20261206T100000
 DTEND;TZID=Europe/London:20261206T160000
@@ -318,5 +257,66 @@ DESCRIPTION:Join us for an evening of meditation\, discussion and Dharma t
  eaching. The second half of the class features a conversation about how we
   can relate themes from the Buddhas teachings to our lives today.
 URL:https://www.londonbuddhistcentre.com/whats-on/thurs-night-10-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261211T120000
+DTEND;TZID=Europe/London:20261211T124500
+UID:dc039f69e15e7e14965f6753@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-fri-11-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261211T130000
+DTEND;TZID=Europe/London:20261211T140000
+UID:ff080996f471306ce384b385@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-fri-11-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Evening Restorative Yoga Class
+DTSTART;TZID=Europe/London:20261211T173000
+DTEND;TZID=Europe/London:20261211T183000
+UID:c9b88c33103fc55cd8f991a3@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/fri-eve-yoga-11-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sub30 Friday Class
+DTSTART;TZID=Europe/London:20261211T191500
+DTEND;TZID=Europe/London:20261211T214500
+UID:ce3af52a10826f9836869283@lbc-ics
+DESCRIPTION:Join others aged 18–30 for an evening of meditation\, discus
+ sion and reflecting on what is most valuable in life.
+URL:https://www.londonbuddhistcentre.com/whats-on/sub30-friday-class-11-de
+ c-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Friday Night Class
+DTSTART;TZID=Europe/London:20261211T191500
+DTEND;TZID=Europe/London:20261211T213000
+UID:96373cd396c5518862fc3f4a@lbc-ics
+DESCRIPTION:Vidyasakhi returns with episode 4 of Stories from the Life and
+  Liberation of Padmasambhava: Padmasambhava meets his Consort. Ready at la
+ st to free all beings from Samsara\, the Guru realises he can't do it alon
+ e\, and must take perhaps the biggest risk of his career so far.
+URL:https://www.londonbuddhistcentre.com/whats-on/fri-night-11-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Morning Yoga Class
+DTSTART;TZID=Europe/London:20261212T100000
+DTEND;TZID=Europe/London:20261212T111500
+UID:5a4c932869ef5928c39065cf@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/morning-yoga-12-dec
 END:VEVENT
 END:VCALENDAR
