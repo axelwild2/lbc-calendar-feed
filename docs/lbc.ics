@@ -39,30 +39,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/the-mythic-return-journe
  y-17-nov-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:LGBTQIA+ Sangha Day Retreat
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T160000
-UID:3dc4dc7b66a3948f8fc9f16c@lbc-ics
-DESCRIPTION:A day led by and for people identifying as LGBTQIA+\, with med
- itation\, talks\, discussion groups and ritual\, focusing on inclusivity a
- nd deepening friendships.
-URL:https://www.londonbuddhistcentre.com/whats-on/lgbtqia-sangha-day-retre
- at-06-dec-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Buddhism & Deep Ecology Day
-DTSTART;TZID=Europe/London:20261206T100000
-DTEND;TZID=Europe/London:20261206T170000
-UID:67ecf1d03ae28c9efb779e4f@lbc-ics
-DESCRIPTION:Join Sanghasiha\, Guhyasakhi and friends for a day retreat exp
- loring our relationship with ourselves\, each other and the other-than-hum
- an world. There will be ritual\, guided meditations\, talks and conversati
- ons as we deepen our connection with all the beings that we share these la
- nds with.
-URL:https://www.londonbuddhistcentre.com/whats-on/buddhism-deep-ecology-da
- y-06-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
 DTSTART;TZID=Europe/London:20261207T120000
 DTEND;TZID=Europe/London:20261207T124500
@@ -318,5 +294,24 @@ DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
   meditation - encouraging flexibility\, strength and awareness of physical
   sensations.
 URL:https://www.londonbuddhistcentre.com/whats-on/morning-yoga-12-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Saturday Morning Class
+DTSTART;TZID=Europe/London:20261212T103000
+DTEND;TZID=Europe/London:20261212T123000
+UID:a918be278557093e750a2f9f@lbc-ics
+DESCRIPTION:Drop in and visit us in Bethnal Green to either learn to medit
+ ate from scratch or join the regulars to take your practice deeper.
+URL:https://www.londonbuddhistcentre.com/whats-on/sat-morn-12-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Saturday Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261212T113000
+DTEND;TZID=Europe/London:20261212T124500
+UID:ed92e43da803b34f06c43ddc@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-sat-12-dec
 END:VEVENT
 END:VCALENDAR
