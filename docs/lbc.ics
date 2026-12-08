@@ -4,17 +4,6 @@ PRODID:-//London Buddhist Centre//Auto ICS//EN
 X-WR-CALNAME:London Buddhist Centre
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-SUMMARY:Introduction to Buddhism & Meditation Course
-DTSTART;TZID=Europe/London:20261102T191500
-DTEND;TZID=Europe/London:20261102T214500
-UID:96cecf33132131e629bf6305@lbc-ics
-DESCRIPTION:This six-week course on Monday evenings will introduce you to 
- key Buddhist principles and two meditation practices that cultivate self-a
- wareness\, open-heartedness\, and insight.
-URL:https://www.londonbuddhistcentre.com/whats-on/introduction-to-buddhism
- -meditation-course-nov-26
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mindful Recovery Course
 DTSTART;TZID=Europe/London:20261109T191500
 DTEND;TZID=Europe/London:20261109T213000
@@ -37,47 +26,6 @@ DESCRIPTION:Life is a journey – but what are we really seeking? On this
  ng and realising our human potential.
 URL:https://www.londonbuddhistcentre.com/whats-on/the-mythic-return-journe
  y-17-nov-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261207T120000
-DTEND;TZID=Europe/London:20261207T124500
-UID:62e0b3c833a930162247e9da@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-mon-7-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261207T130000
-DTEND;TZID=Europe/London:20261207T140000
-UID:3bb0270ea68fb7013e15800d@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-mon-7-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Evening Yoga Class
-DTSTART;TZID=Europe/London:20261207T173000
-DTEND;TZID=Europe/London:20261207T183000
-UID:c9929c2e334c9ccd82f833f8@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-7-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dharma Night Series: The Great Phases of Buddhism
-DTSTART;TZID=Europe/London:20261207T191500
-DTEND;TZID=Europe/London:20261207T213000
-UID:f1df86d0c9865251ff554a1e@lbc-ics
-DESCRIPTION:In this Dharma Night series we'll look at how each of the thre
- e great yanas—or vehicles—offers a distinct vision of the mind\, pract
- ice\, and the nature of the Buddha. Join us for an evening of meditation\,
-  discussion and Dharma teaching.
-URL:https://www.londonbuddhistcentre.com/whats-on/dharma-night-7-dec
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
@@ -313,5 +261,58 @@ DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
   meditation - encouraging flexibility\, strength and awareness of physical
   sensations.
 URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-sat-12-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261212T130000
+DTEND;TZID=Europe/London:20261212T140000
+UID:139546dd103d85312814e3f7@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-sat-12-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Poems for Christmas
+DTSTART;TZID=Europe/London:20261212T183000
+DTEND;TZID=Europe/London:20261212T213000
+UID:aec7fd7a52603c450d87e66a@lbc-ics
+DESCRIPTION:What poems would you like for Christmas? At this special event
+  at the Mandala Café\, Maitreyabandhu will be reading his selection of th
+ e poems he’d like to unwrap on Christmas morning.
+URL:https://www.londonbuddhistcentre.com/whats-on/poems-for-christmas-12-d
+ ec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Film Night: Cinema Paradiso (1988)
+DTSTART;TZID=Europe/London:20261212T191500
+DTEND;TZID=Europe/London:20261212T220000
+UID:4ee4118018cb3a7ede6964aa@lbc-ics
+DESCRIPTION:A warm\, nostalgic story about first love\, growing up\, and t
+ he pull of the movies that shaped us.
+URL:https://www.londonbuddhistcentre.com/whats-on/film-night-cinema-paradi
+ so-1988-12-dec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:People of Colour Online Class
+DTSTART;TZID=Europe/London:20261213T100000
+DTEND;TZID=Europe/London:20261213T113000
+UID:f9dbcbfcee6c32830af08f22@lbc-ics
+DESCRIPTION:A chance for people of colour to come together\, meditate and 
+ reflect on our lives in light of the Buddha’s teachings. All levels of e
+ xperience welcome.
+URL:https://www.londonbuddhistcentre.com/whats-on/people-of-colour-online-
+ class-13-dec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mindful Morning for Teens
+DTSTART;TZID=Europe/London:20261213T110000
+DTEND;TZID=Europe/London:20261213T133000
+UID:27d87fc4def0559332bed327@lbc-ics
+DESCRIPTION:Meet with like-minded teens (12–17 years old) to learn about
+  Buddhism and meditation\, and explore how to have a positive impact in th
+ e world and increase your mental well-being.
+URL:https://www.londonbuddhistcentre.com/whats-on/mindful-morning-for-teen
+ s-13-dec-2026
 END:VEVENT
 END:VCALENDAR
