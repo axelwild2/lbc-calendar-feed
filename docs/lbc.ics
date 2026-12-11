@@ -18,49 +18,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/mindful-recovery-nov-202
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261210T120000
-DTEND;TZID=Europe/London:20261210T124500
-UID:164d4f3b4b59d4344b96921a@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-thu-10-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261210T130000
-DTEND;TZID=Europe/London:20261210T140000
-UID:642e777bd0aa73b5f6ed8072@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-10-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eight Step Recovery Group for Men
-DTSTART;TZID=Europe/London:20261210T170000
-DTEND;TZID=Europe/London:20261210T183000
-UID:855b0101095c80ca2c755d9a@lbc-ics
-DESCRIPTION:Eight Step Recovery is an alternative recovery program to the 
- 12-Step program of Alcoholic Anonymous. The program is a set of mindfulnes
- s teachings outlining a suggested course of action for recovery from addic
- tion\, stinking thinking\, negative mental states\, and compulsive and obs
- essive behaviours.
-URL:https://www.londonbuddhistcentre.com/whats-on/eight-step-recovery-for-
- men-10-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thursday Night Class: Meditation & In-Conversation
-DTSTART;TZID=Europe/London:20261210T191500
-DTEND;TZID=Europe/London:20261210T211500
-UID:1312011ef391d4fc8ff006a9@lbc-ics
-DESCRIPTION:Join us for an evening of meditation\, discussion and Dharma t
- eaching. The second half of the class features a conversation about how we
-  can relate themes from the Buddhas teachings to our lives today.
-URL:https://www.londonbuddhistcentre.com/whats-on/thurs-night-10-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
 DTSTART;TZID=Europe/London:20261211T120000
 DTEND;TZID=Europe/London:20261211T124500
 UID:dc039f69e15e7e14965f6753@lbc-ics
@@ -315,5 +272,44 @@ DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
  om and develop your ability to work creatively with your mind. Ideal for c
  omplete newcomers and for those who want to keep learning.
 URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-wed-16-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mantra Chanting
+DTSTART;TZID=Europe/London:20261216T173000
+DTEND;TZID=Europe/London:20261216T183000
+UID:dc79f7fb3e8fc13bc815a82b@lbc-ics
+DESCRIPTION:Here's a chance to chant a few different Buddhist mantras in a
+  group as a way to going deeper in one's experience.
+URL:https://www.londonbuddhistcentre.com/whats-on/mantra-chanting-16-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Evening Yoga Class
+DTSTART;TZID=Europe/London:20261216T173000
+DTEND;TZID=Europe/London:20261216T183000
+UID:7ac0827dd57f63314d3bd753@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-16-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Meditation: The Only Way is Up
+DTSTART;TZID=Europe/London:20261216T191500
+DTEND;TZID=Europe/London:20261216T213000
+UID:7485ea956b308af471852bf8@lbc-ics
+DESCRIPTION:Meditation is much more than a way to relax or manage stress. 
+ It's a path from everyday consciousness to transcendental consciousness. C
+ ome along and take your life seriously. Suitable for all.
+URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-16-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261217T120000
+DTEND;TZID=Europe/London:20261217T124500
+UID:fa9843ded4b24abb4c253271@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-thu-17-dec
 END:VEVENT
 END:VCALENDAR
