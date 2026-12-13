@@ -17,66 +17,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/mindful-recovery-nov-202
  6
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Morning Yoga Class
-DTSTART;TZID=Europe/London:20261212T100000
-DTEND;TZID=Europe/London:20261212T111500
-UID:5a4c932869ef5928c39065cf@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/morning-yoga-12-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Saturday Morning Class
-DTSTART;TZID=Europe/London:20261212T103000
-DTEND;TZID=Europe/London:20261212T123000
-UID:a918be278557093e750a2f9f@lbc-ics
-DESCRIPTION:Drop in and visit us in Bethnal Green to either learn to medit
- ate from scratch or join the regulars to take your practice deeper.
-URL:https://www.londonbuddhistcentre.com/whats-on/sat-morn-12-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Saturday Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261212T113000
-DTEND;TZID=Europe/London:20261212T124500
-UID:ed92e43da803b34f06c43ddc@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-sat-12-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261212T130000
-DTEND;TZID=Europe/London:20261212T140000
-UID:139546dd103d85312814e3f7@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-sat-12-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Poems for Christmas
-DTSTART;TZID=Europe/London:20261212T183000
-DTEND;TZID=Europe/London:20261212T213000
-UID:aec7fd7a52603c450d87e66a@lbc-ics
-DESCRIPTION:What poems would you like for Christmas? At this special event
-  at the Mandala Café\, Maitreyabandhu will be reading his selection of th
- e poems he’d like to unwrap on Christmas morning.
-URL:https://www.londonbuddhistcentre.com/whats-on/poems-for-christmas-12-d
- ec-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Film Night: Cinema Paradiso (1988)
-DTSTART;TZID=Europe/London:20261212T191500
-DTEND;TZID=Europe/London:20261212T220000
-UID:4ee4118018cb3a7ede6964aa@lbc-ics
-DESCRIPTION:A warm\, nostalgic story about first love\, growing up\, and t
- he pull of the movies that shaped us.
-URL:https://www.londonbuddhistcentre.com/whats-on/film-night-cinema-paradi
- so-1988-12-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:People of Colour Online Class
 DTSTART;TZID=Europe/London:20261213T100000
 DTEND;TZID=Europe/London:20261213T113000
@@ -313,5 +253,66 @@ DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
  om and develop your ability to work creatively with your mind. Ideal for c
  omplete newcomers and for those who want to keep learning.
 URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-fri-18-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Evening Restorative Yoga Class
+DTSTART;TZID=Europe/London:20261218T173000
+DTEND;TZID=Europe/London:20261218T183000
+UID:a27023cd79fe8a497d6c881a@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/fri-eve-yoga-18-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Friday Night Class
+DTSTART;TZID=Europe/London:20261218T191500
+DTEND;TZID=Europe/London:20261218T213000
+UID:048bc590eee0cc820e26135a@lbc-ics
+DESCRIPTION:End the week in person at the LBC with an inspiring evening of
+  meditation\, tale-telling and ritual. For anyone who is familiar with the
+  basics of the Mindfulness of Breathing and Metta Bhavana meditation pract
+ ices.
+URL:https://www.londonbuddhistcentre.com/whats-on/fri-night-18-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Festive Season at the LBC
+DTSTART;TZID=Europe/London:20271219T100000
+DTEND;TZID=Europe/London:20271219T170000
+UID:662ea37829c31300e091c021@lbc-ics
+DESCRIPTION:Find stillness in the midst of the festive season\, with day r
+ etreats\, morning meditations\, yoga and a New Year's Eve celebration at t
+ he LBC and online.
+URL:https://www.londonbuddhistcentre.com/whats-on/the-festive-season-at-th
+ e-lbc
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Morning Yoga Class
+DTSTART;TZID=Europe/London:20261219T100000
+DTEND;TZID=Europe/London:20261219T111500
+UID:589a5627bb664b6b1dbaaef1@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/morning-yoga-19-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Saturday Morning Class
+DTSTART;TZID=Europe/London:20261219T103000
+DTEND;TZID=Europe/London:20261219T123000
+UID:effe2d3783e998eb3c35106e@lbc-ics
+DESCRIPTION:Drop in and visit us in Bethnal Green to either learn to medit
+ ate from scratch or join the regulars to take your practice deeper.
+URL:https://www.londonbuddhistcentre.com/whats-on/sat-morn-19-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Saturday Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261219T113000
+DTEND;TZID=Europe/London:20261219T124500
+UID:2d158741bf3265ef97769cea@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-sat-19-dec
 END:VEVENT
 END:VCALENDAR
