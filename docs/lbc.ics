@@ -4,66 +4,6 @@ PRODID:-//London Buddhist Centre//Auto ICS//EN
 X-WR-CALNAME:London Buddhist Centre
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-SUMMARY:Daytime Buddhism & Meditation Class
-DTSTART;TZID=Europe/London:20261216T103500
-DTEND;TZID=Europe/London:20261216T123000
-UID:ada237e02e5e872bb5d61bbe@lbc-ics
-DESCRIPTION:In this series\, we will be exploring the essential teachings 
- of Buddhism. We will do this by way of talks\, discussion and workshops lo
- oking at the Three Jewels – Buddha\, Dharma\, Sangha – and seeing how 
- these can guide us in our lives today.
-URL:https://www.londonbuddhistcentre.com/whats-on/daytime-buddhism-16-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261216T120000
-DTEND;TZID=Europe/London:20261216T124500
-UID:06d249a28936ad6d85a6d4fa@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-wed-16-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261216T130000
-DTEND;TZID=Europe/London:20261216T140000
-UID:6be799da9c37a66c836196f0@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-wed-16-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mantra Chanting
-DTSTART;TZID=Europe/London:20261216T173000
-DTEND;TZID=Europe/London:20261216T183000
-UID:dc79f7fb3e8fc13bc815a82b@lbc-ics
-DESCRIPTION:Here's a chance to chant a few different Buddhist mantras in a
-  group as a way to going deeper in one's experience.
-URL:https://www.londonbuddhistcentre.com/whats-on/mantra-chanting-16-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Evening Yoga Class
-DTSTART;TZID=Europe/London:20261216T173000
-DTEND;TZID=Europe/London:20261216T183000
-UID:7ac0827dd57f63314d3bd753@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-16-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Meditation: The Only Way is Up
-DTSTART;TZID=Europe/London:20261216T191500
-DTEND;TZID=Europe/London:20261216T213000
-UID:7485ea956b308af471852bf8@lbc-ics
-DESCRIPTION:Meditation is much more than a way to relax or manage stress. 
- It's a path from everyday consciousness to transcendental consciousness. C
- ome along and take your life seriously. Suitable for all.
-URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-16-dec
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
 DTSTART;TZID=Europe/London:20261217T120000
 DTEND;TZID=Europe/London:20261217T124500
@@ -309,5 +249,66 @@ DESCRIPTION:You can either learn to meditate from scratch and develop the
  foundations for a daily practice or join the regulars to build on what you
   know and discover how to apply Wisdom reflections in meditation.
 URL:https://www.londonbuddhistcentre.com/whats-on/tues-night-22-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[Cancelled] Daytime Buddhism & Meditation Class
+DTSTART;TZID=Europe/London:20261223T103500
+DTEND;TZID=Europe/London:20261223T123000
+UID:9237435dd1dc4c767f48e978@lbc-ics
+DESCRIPTION:[Cancelled - returns 6 Jan] We will be examining the Ten Fette
+ rs\, the inclinations\, attitudes and illusions we must break in order to 
+ gain full Enlightenment. Join in for our regular daytime weekly class of D
+ harma teaching and meditation. In person at the LBC and live on Zoom.
+URL:https://www.londonbuddhistcentre.com/whats-on/daytime-buddhism-23-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261223T120000
+DTEND;TZID=Europe/London:20261223T124500
+UID:45a6fda0ce2391ba0e4b9649@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-wed-23-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261223T130000
+DTEND;TZID=Europe/London:20261223T140000
+UID:38873b5cc71d33d5aae4744a@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-wed-23-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Evening Yoga Class
+DTSTART;TZID=Europe/London:20261223T173000
+DTEND;TZID=Europe/London:20261223T183000
+UID:1177bc84c67bdab55a040425@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-23-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Winter Intensive Retreat
+DTSTART;TZID=Europe/London:20271223T183000
+DTEND;TZID=Europe/London:20271223T120000
+UID:6c58acc8f886d5557f5d951f@lbc-ics
+DESCRIPTION:This intensive retreat offers a chance to move into stillness 
+ and deepen your meditation practice – including with one-to-one meditati
+ on reviews and a longer period of silence.
+URL:https://www.londonbuddhistcentre.com/whats-on/winter-intensive-retreat
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wednesday Night Meditation
+DTSTART;TZID=Europe/London:20261223T191500
+DTEND;TZID=Europe/London:20261223T213000
+UID:3538ef36c1c44d983a9e5195@lbc-ics
+DESCRIPTION:Our weekly Wednesday class gives you the chance to learn fresh
+  approaches to meditation\, try them out and ask questions to experienced 
+ meditators.
+URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-23-dec
 END:VEVENT
 END:VCALENDAR
