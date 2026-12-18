@@ -5,49 +5,6 @@ X-WR-CALNAME:London Buddhist Centre
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261217T120000
-DTEND;TZID=Europe/London:20261217T124500
-UID:fa9843ded4b24abb4c253271@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-thu-17-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261217T130000
-DTEND;TZID=Europe/London:20261217T140000
-UID:2acf2a65ee9b4bc878e7e7f7@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-17-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Eight Step Recovery Group for Men
-DTSTART;TZID=Europe/London:20261217T170000
-DTEND;TZID=Europe/London:20261217T183000
-UID:d6d5d4197e4d0f41eca5d43c@lbc-ics
-DESCRIPTION:Eight Step Recovery is an alternative recovery program to the 
- 12-Step program of Alcoholic Anonymous. The program is a set of mindfulnes
- s teachings outlining a suggested course of action for recovery from addic
- tion\, stinking thinking\, negative mental states\, and compulsive and obs
- essive behaviours.
-URL:https://www.londonbuddhistcentre.com/whats-on/eight-step-recovery-for-
- men-17-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Thursday Night Class: Meditation & In-Conversation
-DTSTART;TZID=Europe/London:20261217T191500
-DTEND;TZID=Europe/London:20261217T211500
-UID:dc1b694818014f6ff2fe618d@lbc-ics
-DESCRIPTION:Join us for an evening of meditation\, discussion and Dharma t
- eaching. The second half of the class features a conversation about how we
-  can relate themes from the Buddhas teachings to our lives today.
-URL:https://www.londonbuddhistcentre.com/whats-on/thurs-night-17-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
 DTSTART;TZID=Europe/London:20261218T120000
 DTEND;TZID=Europe/London:20261218T124500
 UID:30c7260bfd52d20473e424fc@lbc-ics
@@ -149,7 +106,7 @@ URL:https://www.londonbuddhistcentre.com/whats-on/winter-solstice-yoga-aft
  ernoon-20-dec-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Festive Season Morning Meditations
+SUMMARY:Festive Season Online Morning Meditations
 DTSTART;TZID=Europe/London:20261221T080000
 DTEND;TZID=Europe/London:20261221T090000
 UID:e0bf05887e806ce6b593141f@lbc-ics
@@ -218,18 +175,6 @@ DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
  om and develop your ability to work creatively with your mind. Ideal for c
  omplete newcomers and for those who want to keep learning.
 URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-tue-22-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Qigong
-DTSTART;TZID=Europe/London:20261222T173000
-DTEND;TZID=Europe/London:20261222T183000
-UID:99f0f66a4852919a4806e05b@lbc-ics
-DESCRIPTION:Qigong (pronounced "chee-gong") is a system of exercises which
-  helps us cultivate awareness and connect with our bodies through simple b
- reathing exercises and movement techniques\, and can be a great way to pre
- pare for meditation. Join us for a beginner-friendly session led by Serene
- . No experience necessary.
-URL:https://www.londonbuddhistcentre.com/whats-on/qigong-22-dec
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Winter Retreat 2026
@@ -310,5 +255,56 @@ DESCRIPTION:Our weekly Wednesday class gives you the chance to learn fresh
   approaches to meditation\, try them out and ask questions to experienced 
  meditators.
 URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-23-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Full Moon Puja
+DTSTART;TZID=Europe/London:20261223T214500
+DTEND;TZID=Europe/London:20261223T221500
+UID:e47913dd825a5b6ddaf6f18b@lbc-ics
+DESCRIPTION:After the Wednesday Night Class\, we’ll come together for a 
+ short ritual to mark the full moon. All are welcome to join in\, whether o
+ r not you’ve taken part in a Buddhist ritual before.
+URL:https://www.londonbuddhistcentre.com/whats-on/full-moon-puja-23-dec-20
+ 26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20261224T120000
+DTEND;TZID=Europe/London:20261224T124500
+UID:d23490b6183f30996ad6a2cb@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-thu-24-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261224T130000
+DTEND;TZID=Europe/London:20261224T140000
+UID:109cb96678e5a8aa15c1dcbb@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-24-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas Day Retreat
+DTSTART;TZID=Europe/London:20261225T100000
+DTEND;TZID=Europe/London:20261225T160000
+UID:0590828861e092536e30f6b6@lbc-ics
+DESCRIPTION:For an alternative Christmas Day\, spend it with others at the
+  LBC practising meditation\, reflection and ritual.
+URL:https://www.londonbuddhistcentre.com/whats-on/christmas-day-retreat-25
+ -dec-2026
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boxing Day Retreat
+DTSTART;TZID=Europe/London:20261226T100000
+DTEND;TZID=Europe/London:20261226T160000
+UID:1074a1216aeacd6daa5630f2@lbc-ics
+DESCRIPTION:Spend this Boxing Day in community at the LBC practising medit
+ ation\, reflection and ritual.
+URL:https://www.londonbuddhistcentre.com/whats-on/boxing-day-retreat-26-de
+ c-2026
 END:VEVENT
 END:VCALENDAR
