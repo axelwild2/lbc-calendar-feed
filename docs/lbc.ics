@@ -15,17 +15,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/the-festive-season-at-th
  e-lbc-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Winter Solstice Yoga Afternoon
-DTSTART;TZID=Europe/London:20261220T150000
-DTEND;TZID=Europe/London:20261220T170000
-UID:80eb1d204cb5605570151414@lbc-ics
-DESCRIPTION:An opportunity to rest and relax as we head into the shortest 
- day of the year. A longer session of Yoga and Yoga Nidra to restore and re
- juvenate body\, heart and mind.
-URL:https://www.londonbuddhistcentre.com/whats-on/winter-solstice-yoga-aft
- ernoon-20-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Festive Season Online Morning Meditations
 DTSTART;TZID=Europe/London:20261221T080000
 DTEND;TZID=Europe/London:20261221T090000
@@ -307,5 +296,15 @@ DESCRIPTION:Our weekly Wednesday class gives you the chance to learn fresh
   approaches to meditation\, try them out and ask questions to experienced 
  meditators.
 URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-30-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261231T130000
+DTEND;TZID=Europe/London:20261231T140000
+UID:438b0cef2fcd9d87f78e0eea@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-31-dec
 END:VEVENT
 END:VCALENDAR
