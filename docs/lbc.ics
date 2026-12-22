@@ -25,45 +25,14 @@ URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
  editations-21-dec-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261221T120000
-DTEND;TZID=Europe/London:20261221T124500
-UID:a75faf0928264d43bf84ad02@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-mon-21-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261221T130000
-DTEND;TZID=Europe/London:20261221T140000
-UID:a549080679d5b57b4f2ee48e@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-mon-21-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Evening Yoga Class
-DTSTART;TZID=Europe/London:20261221T173000
-DTEND;TZID=Europe/London:20261221T183000
-UID:5106f025f8851548e68f6fdc@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-21-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dharma Night
-DTSTART;TZID=Europe/London:20261221T191500
-DTEND;TZID=Europe/London:20261221T213000
-UID:615885694c1de4e3ded95286@lbc-ics
-DESCRIPTION:Our Dharma Night class explores aspects of the Buddhist vision
- \, drawing on two and a half thousand years of teachings to find practical
-  application in the modern world. Join us for an evening of meditation\, d
- iscussion and Dharma teaching.
-URL:https://www.londonbuddhistcentre.com/whats-on/dharma-night-21-dec
+SUMMARY:Festive Season Online Morning Meditations
+DTSTART;TZID=Europe/London:20261222T080000
+DTEND;TZID=Europe/London:20261222T090000
+UID:219aef973380bd8784920460@lbc-ics
+DESCRIPTION:A week-long series of guided meditation over the Christmas per
+ iod. An opportunity to meditate with others and ask questions.
+URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
+ editations-tue-22-dec-26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
@@ -103,6 +72,16 @@ DESCRIPTION:You can either learn to meditate from scratch and develop the
  foundations for a daily practice or join the regulars to build on what you
   know and discover how to apply Wisdom reflections in meditation.
 URL:https://www.londonbuddhistcentre.com/whats-on/tues-night-22-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Festive Season Online Morning Meditations
+DTSTART;TZID=Europe/London:20261223T080000
+DTEND;TZID=Europe/London:20261223T090000
+UID:f3ef24d144085fd3e84eb50b@lbc-ics
+DESCRIPTION:A week-long series of guided meditation over the Christmas per
+ iod. An opportunity to meditate with others and ask questions.
+URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
+ editations-wed-23-dec-26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[Cancelled] Daytime Buddhism & Meditation Class
@@ -177,6 +156,16 @@ URL:https://www.londonbuddhistcentre.com/whats-on/full-moon-puja-23-dec-20
  26
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Festive Season Online Morning Meditations
+DTSTART;TZID=Europe/London:20261224T080000
+DTEND;TZID=Europe/London:20261224T090000
+UID:891ff34fed1f54d18294629d@lbc-ics
+DESCRIPTION:A week-long series of guided meditation over the Christmas per
+ iod. An opportunity to meditate with others and ask questions.
+URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
+ editations-thu-24-dec-26
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Lunchtime Yoga Class
 DTSTART;TZID=Europe/London:20261224T120000
 DTEND;TZID=Europe/London:20261224T124500
@@ -195,6 +184,16 @@ DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
  om and develop your ability to work creatively with your mind. Ideal for c
  omplete newcomers and for those who want to keep learning.
 URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-24-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Festive Season Online Morning Meditations
+DTSTART;TZID=Europe/London:20261225T080000
+DTEND;TZID=Europe/London:20261225T090000
+UID:e70badf9f9119896516abf93@lbc-ics
+DESCRIPTION:A week-long series of guided meditation over the Christmas per
+ iod. An opportunity to meditate with others and ask questions.
+URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
+ editations-fri-25-dec-26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Christmas Day Retreat
@@ -237,6 +236,16 @@ URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
  editations-28-dec-2026
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Festive Season Online Morning Meditations
+DTSTART;TZID=Europe/London:20261228T080000
+DTEND;TZID=Europe/London:20261228T090000
+UID:aa2b2840d99b799a7887c6b1@lbc-ics
+DESCRIPTION:A week-long series of guided meditation in the lead up to the 
+ new year. An opportunity to meditate with others and ask questions.
+URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
+ editations-mon-28-dec-26
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Lunchtime Meditation Class
 DTSTART;TZID=Europe/London:20261228T130000
 DTEND;TZID=Europe/London:20261228T140000
@@ -256,6 +265,16 @@ DESCRIPTION:Our Dharma Night class explores aspects of the Buddhist vision
   application in the modern world. Join us for an evening of meditation\, d
  iscussion and Dharma teaching.
 URL:https://www.londonbuddhistcentre.com/whats-on/dharma-night-28-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Festive Season Online Morning Meditations
+DTSTART;TZID=Europe/London:20261229T080000
+DTEND;TZID=Europe/London:20261229T090000
+UID:800d08feed980c6a860760cb@lbc-ics
+DESCRIPTION:A week-long series of guided meditation in the lead up to the 
+ new year. An opportunity to meditate with others and ask questions.
+URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
+ editations-tue-29-dec-26
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lunchtime Meditation Class
@@ -278,33 +297,13 @@ DESCRIPTION:You can either learn to meditate from scratch and develop the
 URL:https://www.londonbuddhistcentre.com/whats-on/tues-night-29-dec
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261230T130000
-DTEND;TZID=Europe/London:20261230T140000
-UID:13f8de239d6c34db07e96d3e@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-wed-30-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Wednesday Night Meditation
-DTSTART;TZID=Europe/London:20261230T191500
-DTEND;TZID=Europe/London:20261230T213000
-UID:3abe060c028b39f583144a16@lbc-ics
-DESCRIPTION:Our weekly Wednesday class gives you the chance to learn fresh
-  approaches to meditation\, try them out and ask questions to experienced 
- meditators.
-URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-30-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261231T130000
-DTEND;TZID=Europe/London:20261231T140000
-UID:438b0cef2fcd9d87f78e0eea@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-31-dec
+SUMMARY:Festive Season Online Morning Meditations
+DTSTART;TZID=Europe/London:20261230T080000
+DTEND;TZID=Europe/London:20261230T090000
+UID:80bf776e8c68f36ef138ec38@lbc-ics
+DESCRIPTION:A week-long series of guided meditation in the lead up to the 
+ new year. An opportunity to meditate with others and ask questions.
+URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
+ editations-wed-30-dec-26
 END:VEVENT
 END:VCALENDAR
