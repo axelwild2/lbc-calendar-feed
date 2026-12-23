@@ -25,36 +25,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
  editations-21-dec-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Festive Season Online Morning Meditations
-DTSTART;TZID=Europe/London:20261222T080000
-DTEND;TZID=Europe/London:20261222T090000
-UID:219aef973380bd8784920460@lbc-ics
-DESCRIPTION:A week-long series of guided meditation over the Christmas per
- iod. An opportunity to meditate with others and ask questions.
-URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
- editations-tue-22-dec-26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Yoga Class
-DTSTART;TZID=Europe/London:20261222T120000
-DTEND;TZID=Europe/London:20261222T124500
-UID:642a2012abb2eaf739c4ec90@lbc-ics
-DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
-  meditation - encouraging flexibility\, strength and awareness of physical
-  sensations.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-tue-22-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261222T130000
-DTEND;TZID=Europe/London:20261222T140000
-UID:f07de9427aea98d5d33e4462@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-tue-22-dec
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Winter Retreat 2026
 DTSTART;TZID=Europe/London:20271222T180000
 DTEND;TZID=Europe/London:20271222T120000
@@ -62,16 +32,6 @@ UID:6c454b9d2c487bef399aa9a5@lbc-ics
 DESCRIPTION:The ten-day Winter Retreat is a vital opportunity\, in this da
  rkest time of the year\, to open up to a new kind of consciousness.
 URL:https://www.londonbuddhistcentre.com/whats-on/the-winter-retreat-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tuesday Night Meditation Class
-DTSTART;TZID=Europe/London:20261222T191500
-DTEND;TZID=Europe/London:20261222T213000
-UID:a1a6d2eca3132a0f84a35229@lbc-ics
-DESCRIPTION:You can either learn to meditate from scratch and develop the 
- foundations for a daily practice or join the regulars to build on what you
-  know and discover how to apply Wisdom reflections in meditation.
-URL:https://www.londonbuddhistcentre.com/whats-on/tues-night-22-dec
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Festive Season Online Morning Meditations
@@ -305,5 +265,45 @@ DESCRIPTION:A week-long series of guided meditation in the lead up to the
  new year. An opportunity to meditate with others and ask questions.
 URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
  editations-wed-30-dec-26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261230T130000
+DTEND;TZID=Europe/London:20261230T140000
+UID:13f8de239d6c34db07e96d3e@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-wed-30-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Wednesday Night Meditation
+DTSTART;TZID=Europe/London:20261230T191500
+DTEND;TZID=Europe/London:20261230T213000
+UID:3abe060c028b39f583144a16@lbc-ics
+DESCRIPTION:Our weekly Wednesday class gives you the chance to learn fresh
+  approaches to meditation\, try them out and ask questions to experienced 
+ meditators.
+URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-30-dec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Festive Season Online Morning Meditations
+DTSTART;TZID=Europe/London:20261231T080000
+DTEND;TZID=Europe/London:20261231T090000
+UID:da397c254195530613c7f84c@lbc-ics
+DESCRIPTION:A week-long series of guided meditation in the lead up to the 
+ new year. An opportunity to meditate with others and ask questions.
+URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
+ editations-thu-31-dec-26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20261231T130000
+DTEND;TZID=Europe/London:20261231T140000
+UID:438b0cef2fcd9d87f78e0eea@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-31-dec
 END:VEVENT
 END:VCALENDAR
