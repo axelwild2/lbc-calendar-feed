@@ -15,16 +15,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/the-festive-season-at-th
  e-lbc-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Festive Season Online Morning Meditations
-DTSTART;TZID=Europe/London:20261221T080000
-DTEND;TZID=Europe/London:20261221T090000
-UID:e0bf05887e806ce6b593141f@lbc-ics
-DESCRIPTION:A week-long series of guided meditation over the Christmas per
- iod. An opportunity to meditate with others and ask questions.
-URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
- editations-21-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Winter Retreat 2026
 DTSTART;TZID=Europe/London:20271222T180000
 DTEND;TZID=Europe/London:20271222T120000
@@ -42,26 +32,6 @@ DESCRIPTION:This intensive retreat offers a chance to move into stillness
  and deepen your meditation practice – including with one-to-one meditati
  on reviews and a longer period of silence.
 URL:https://www.londonbuddhistcentre.com/whats-on/winter-intensive-retreat
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festive Season Online Morning Meditations
-DTSTART;TZID=Europe/London:20261225T080000
-DTEND;TZID=Europe/London:20261225T090000
-UID:e70badf9f9119896516abf93@lbc-ics
-DESCRIPTION:A week-long series of guided meditation over the Christmas per
- iod. An opportunity to meditate with others and ask questions.
-URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
- editations-fri-25-dec-26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Christmas Day Retreat
-DTSTART;TZID=Europe/London:20261225T100000
-DTEND;TZID=Europe/London:20261225T160000
-UID:0590828861e092536e30f6b6@lbc-ics
-DESCRIPTION:For an alternative Christmas Day\, spend it with others at the
-  LBC practising meditation\, reflection and ritual.
-URL:https://www.londonbuddhistcentre.com/whats-on/christmas-day-retreat-25
- -dec-2026
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Boxing Day Retreat
@@ -306,5 +276,37 @@ DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
  om and develop your ability to work creatively with your mind. Ideal for c
  omplete newcomers and for those who want to keep learning.
 URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-mon-4-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Evening Yoga Class
+DTSTART;TZID=Europe/London:20270104T173000
+DTEND;TZID=Europe/London:20270104T183000
+UID:d95a688985b379fe1b974d38@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-4-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dharma Night
+DTSTART;TZID=Europe/London:20270104T191500
+DTEND;TZID=Europe/London:20270104T213000
+UID:3af47fc93f5697b2c70e0791@lbc-ics
+DESCRIPTION:Our Dharma Night class explores aspects of the Buddhist vision
+ \, drawing on two and a half thousand years of teachings to find practical
+  application in the modern world. Join us for an evening of meditation\, d
+ iscussion and Dharma teaching.
+URL:https://www.londonbuddhistcentre.com/whats-on/dharma-night-4-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online Morning Meditation
+DTSTART;TZID=Europe/London:20270105T073000
+DTEND;TZID=Europe/London:20270105T083000
+UID:cdb26b9410ce9516c22a9939@lbc-ics
+DESCRIPTION:This week-long series of guided meditation happens at the star
+ t of every month. An opportunity to meditate with others and ask questions
+ .
+URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
+ n-tue-5-jan-27
 END:VEVENT
 END:VCALENDAR
