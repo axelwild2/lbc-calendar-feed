@@ -34,26 +34,6 @@ DESCRIPTION:This intensive retreat offers a chance to move into stillness
 URL:https://www.londonbuddhistcentre.com/whats-on/winter-intensive-retreat
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Boxing Day Retreat
-DTSTART;TZID=Europe/London:20261226T100000
-DTEND;TZID=Europe/London:20261226T160000
-UID:1074a1216aeacd6daa5630f2@lbc-ics
-DESCRIPTION:Spend this Boxing Day in community at the LBC practising medit
- ation\, reflection and ritual.
-URL:https://www.londonbuddhistcentre.com/whats-on/boxing-day-retreat-26-de
- c-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Yin to Yang Yoga Morning
-DTSTART;TZID=Europe/London:20261226T110000
-DTEND;TZID=Europe/London:20261226T130000
-UID:ee7f2079d84753bc0e0c1c1d@lbc-ics
-DESCRIPTION:A morning of longer held poses helping our bodies to relax and
-  open into movement and flow.
-URL:https://www.londonbuddhistcentre.com/whats-on/yin-to-yang-yoga-morning
- -26-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Festive Season Online Morning Meditations
 DTSTART;TZID=Europe/London:20271228T080000
 DTEND;TZID=Europe/London:20271228T090000
@@ -308,5 +288,25 @@ DESCRIPTION:This week-long series of guided meditation happens at the star
  .
 URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
  n-tue-5-jan-27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20270105T120000
+DTEND;TZID=Europe/London:20270105T124500
+UID:1547aa7832fdacd5bf9bf4e0@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-tue-5-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20270105T130000
+DTEND;TZID=Europe/London:20270105T140000
+UID:8388e95d0b5a0d655d11d330@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-tue-5-jan
 END:VEVENT
 END:VCALENDAR
