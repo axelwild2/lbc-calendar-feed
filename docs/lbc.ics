@@ -45,36 +45,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Festive Season Online Morning Meditations
-DTSTART;TZID=Europe/London:20261229T080000
-DTEND;TZID=Europe/London:20261229T090000
-UID:800d08feed980c6a860760cb@lbc-ics
-DESCRIPTION:A week-long series of guided meditation in the lead up to the 
- new year. An opportunity to meditate with others and ask questions.
-URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
- editations-tue-29-dec-26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261229T130000
-DTEND;TZID=Europe/London:20261229T140000
-UID:864950fded52740e88fd060c@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-tue-29-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tuesday Night Meditation Class
-DTSTART;TZID=Europe/London:20261229T191500
-DTEND;TZID=Europe/London:20261229T213000
-UID:8f7945553c46a2639073c857@lbc-ics
-DESCRIPTION:You can either learn to meditate from scratch and develop the 
- foundations for a daily practice or join the regulars to build on what you
-  know and discover how to apply Wisdom reflections in meditation.
-URL:https://www.londonbuddhistcentre.com/whats-on/tues-night-29-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festive Season Online Morning Meditations
 DTSTART;TZID=Europe/London:20261230T080000
 DTEND;TZID=Europe/London:20261230T090000
 UID:80bf776e8c68f36ef138ec38@lbc-ics
@@ -309,5 +279,38 @@ DESCRIPTION:You can either learn to meditate from scratch and develop the
  foundations for a daily practice or join the regulars to build on what you
   know and discover how to apply Wisdom reflections in meditation.
 URL:https://www.londonbuddhistcentre.com/whats-on/tues-night-5-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online Morning Meditation
+DTSTART;TZID=Europe/London:20270106T073000
+DTEND;TZID=Europe/London:20270106T083000
+UID:88ea368465134d3c0c0e22f4@lbc-ics
+DESCRIPTION:This week-long series of guided meditation happens at the star
+ t of every month. An opportunity to meditate with others and ask questions
+ .
+URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
+ n-wed-6-jan-27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Daytime Buddhism & Meditation Class
+DTSTART;TZID=Europe/London:20270106T103500
+DTEND;TZID=Europe/London:20270106T123000
+UID:b4a5fa4fda6bbde9f8efafc7@lbc-ics
+DESCRIPTION:Join us for our weekly daytime class\, in person at the LBC or
+  live on Zoom. In this series\, we will explore one of the most sublime te
+ achings in the whole of Buddhism\, the Bodhisattva Ideal\, by way of talks
+ \, discussion and ritual\, looking at the Six Perfections as well as indiv
+ idual Bodhisattvas.
+URL:https://www.londonbuddhistcentre.com/whats-on/daytime-buddhism-6-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20270106T120000
+DTEND;TZID=Europe/London:20270106T124500
+UID:15186cca5749fbb108da60f1@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-wed-6-jan
 END:VEVENT
 END:VCALENDAR
