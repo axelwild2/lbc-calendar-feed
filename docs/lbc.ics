@@ -44,37 +44,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
  editations-28-dec-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Festive Season Online Morning Meditations
-DTSTART;TZID=Europe/London:20261231T080000
-DTEND;TZID=Europe/London:20261231T090000
-UID:da397c254195530613c7f84c@lbc-ics
-DESCRIPTION:A week-long series of guided meditation in the lead up to the 
- new year. An opportunity to meditate with others and ask questions.
-URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
- editations-thu-31-dec-26
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lunchtime Meditation Class
-DTSTART;TZID=Europe/London:20261231T130000
-DTEND;TZID=Europe/London:20261231T140000
-UID:438b0cef2fcd9d87f78e0eea@lbc-ics
-DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
- om and develop your ability to work creatively with your mind. Ideal for c
- omplete newcomers and for those who want to keep learning.
-URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-31-dec
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New Year's Eve Supper and Warmup
-DTSTART;TZID=Europe/London:20261231T173000
-DTEND;TZID=Europe/London:20261231T191500
-UID:566b4f6a8d317fb24afe69f1@lbc-ics
-DESCRIPTION:A social start to New Year's Eve at the Mandala Café\, ahead 
- of the celebrations in the shrine room at the London Buddhist Centre. Gath
- er over good food and warm drinks\, then head across for the main event.
-URL:https://www.londonbuddhistcentre.com/whats-on/new-years-eve-supper-and
- -warmup-31-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:New Year's Eve at the LBC
 DTSTART;TZID=Europe/London:20271231T191500
 DTEND;TZID=Europe/London:20271231T003000
@@ -311,5 +280,36 @@ DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
   meditation - encouraging flexibility\, strength and awareness of physical
   sensations.
 URL:https://www.londonbuddhistcentre.com/whats-on/eve-yoga-6-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Meditation: The Only Way is Up
+DTSTART;TZID=Europe/London:20270106T191500
+DTEND;TZID=Europe/London:20270106T213000
+UID:9c917ffbbd94e4ef90ac5292@lbc-ics
+DESCRIPTION:Meditation is much more than a way to relax or manage stress. 
+ It's a path from everyday consciousness to transcendental consciousness. C
+ ome along and take your life seriously. Suitable for all.
+URL:https://www.londonbuddhistcentre.com/whats-on/wed-night-class-6-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online Morning Meditation
+DTSTART;TZID=Europe/London:20270107T073000
+DTEND;TZID=Europe/London:20270107T083000
+UID:848dee813459c315a5dc3d52@lbc-ics
+DESCRIPTION:This week-long series of guided meditation happens at the star
+ t of every month. An opportunity to meditate with others and ask questions
+ .
+URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
+ n-thu-7-jan-27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20270107T120000
+DTEND;TZID=Europe/London:20270107T124500
+UID:682081e4cb1fa98e8e77044f@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-thu-7-jan
 END:VEVENT
 END:VCALENDAR
