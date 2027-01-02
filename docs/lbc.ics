@@ -15,66 +15,6 @@ URL:https://www.londonbuddhistcentre.com/whats-on/the-festive-season-at-th
  e-lbc-2026
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Winter Retreat 2026
-DTSTART;TZID=Europe/London:20271222T180000
-DTEND;TZID=Europe/London:20271222T120000
-UID:6c454b9d2c487bef399aa9a5@lbc-ics
-DESCRIPTION:The ten-day Winter Retreat is a vital opportunity\, in this da
- rkest time of the year\, to open up to a new kind of consciousness.
-URL:https://www.londonbuddhistcentre.com/whats-on/the-winter-retreat-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Winter Intensive Retreat
-DTSTART;TZID=Europe/London:20271223T183000
-DTEND;TZID=Europe/London:20271223T120000
-UID:6c58acc8f886d5557f5d951f@lbc-ics
-DESCRIPTION:This intensive retreat offers a chance to move into stillness 
- and deepen your meditation practice – including with one-to-one meditati
- on reviews and a longer period of silence.
-URL:https://www.londonbuddhistcentre.com/whats-on/winter-intensive-retreat
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festive Season Online Morning Meditations
-DTSTART;TZID=Europe/London:20271228T080000
-DTEND;TZID=Europe/London:20271228T090000
-UID:874dfb440f6f8a50312c366a@lbc-ics
-DESCRIPTION:A week-long series of guided meditation in the lead up to the 
- new year. An opportunity to meditate with others and ask questions.
-URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
- editations-28-dec-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New Year's Eve at the LBC
-DTSTART;TZID=Europe/London:20271231T191500
-DTEND;TZID=Europe/London:20271231T003000
-UID:2e49f8199ded7e1959a6bd18@lbc-ics
-DESCRIPTION:A celebratory evening of meditation\, talks and a ritual at mi
- dnight.
-URL:https://www.londonbuddhistcentre.com/whats-on/new-years-eve-at-the-lbc
- -31-dec-2026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festive Season Online Morning Meditations
-DTSTART;TZID=Europe/London:20270101T080000
-DTEND;TZID=Europe/London:20270101T090000
-UID:557cae36bc2f6304f7b4bfae@lbc-ics
-DESCRIPTION:A week-long series of guided meditation in the lead up to the 
- new year. An opportunity to meditate with others and ask questions.
-URL:https://www.londonbuddhistcentre.com/whats-on/festive-season-morning-m
- editations-fri-1-jan-27
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:New Year's Day Retreat
-DTSTART;TZID=Europe/London:20270101T100000
-DTEND;TZID=Europe/London:20270101T160000
-UID:a8565cbd1fcb3d859c76f657@lbc-ics
-DESCRIPTION:Start the first day of the New Year with significance: a full 
- day of meditation\, silence\, reflection and Buddhist ritual\, led by Bodh
- imati. Suitable for all levels of experience.
-URL:https://www.londonbuddhistcentre.com/whats-on/new-years-day-retreat-01
- -jan-2027
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Saturday Morning Class
 DTSTART;TZID=Europe/London:20270102T103000
 DTEND;TZID=Europe/London:20270102T123000
@@ -311,5 +251,69 @@ DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
   meditation - encouraging flexibility\, strength and awareness of physical
   sensations.
 URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-thu-7-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20270107T130000
+DTEND;TZID=Europe/London:20270107T140000
+UID:ed2a1b54d6af4b2ad296e588@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-thu-7-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eight Step Recovery Group for Men
+DTSTART;TZID=Europe/London:20270107T170000
+DTEND;TZID=Europe/London:20270107T183000
+UID:c6632a09504f00b82b08b013@lbc-ics
+DESCRIPTION:Eight Step Recovery is an alternative recovery program to the 
+ 12-Step program of Alcoholic Anonymous. The program is a set of mindfulnes
+ s teachings outlining a suggested course of action for recovery from addic
+ tion\, stinking thinking\, negative mental states\, and compulsive and obs
+ essive behaviours.
+URL:https://www.londonbuddhistcentre.com/whats-on/eight-step-recovery-for-
+ men-7-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Thursday Night Class: Meditation & In-Conversation
+DTSTART;TZID=Europe/London:20270107T191500
+DTEND;TZID=Europe/London:20270107T211500
+UID:357bf11872dc2ebb4711db16@lbc-ics
+DESCRIPTION:Join us for an evening of meditation\, discussion and Dharma t
+ eaching. The second half of the class features a conversation about how we
+  can relate themes from the Buddhas teachings to our lives today.
+URL:https://www.londonbuddhistcentre.com/whats-on/thurs-night-7-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Online Morning Meditation
+DTSTART;TZID=Europe/London:20270108T073000
+DTEND;TZID=Europe/London:20270108T083000
+UID:41b895f304c0ebc0041f660e@lbc-ics
+DESCRIPTION:This week-long series of guided meditation happens at the star
+ t of every month. An opportunity to meditate with others and ask questions
+ .
+URL:https://www.londonbuddhistcentre.com/whats-on/online-morning-meditatio
+ n-fri-8-jan-27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Yoga Class
+DTSTART;TZID=Europe/London:20270108T120000
+DTEND;TZID=Europe/London:20270108T124500
+UID:fc2c5719f3e24b79e8e4b17f@lbc-ics
+DESCRIPTION:Visit us in Bethnal Green to practice yoga as a foundation for
+  meditation - encouraging flexibility\, strength and awareness of physical
+  sensations.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-yoga-fri-8-jan
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lunchtime Meditation Class
+DTSTART;TZID=Europe/London:20270108T130000
+DTEND;TZID=Europe/London:20270108T140000
+UID:d31afcfb2322e02e816f4d09@lbc-ics
+DESCRIPTION:Join us in person to meditate with others in the LBC shrine ro
+ om and develop your ability to work creatively with your mind. Ideal for c
+ omplete newcomers and for those who want to keep learning.
+URL:https://www.londonbuddhistcentre.com/whats-on/lt-med-fri-8-jan
 END:VEVENT
 END:VCALENDAR
